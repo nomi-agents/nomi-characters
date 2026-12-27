@@ -1,12 +1,48 @@
 # nomi-agents/nomi-characters
 
-Official standalone repository for Nomi desktop character plugins and starter templates.
+[![CI](https://github.com/nomi-agents/nomi-characters/actions/workflows/ci.yml/badge.svg)](https://github.com/nomi-agents/nomi-characters/actions/workflows/ci.yml)
+[![Catalog Release](https://img.shields.io/github/v/release/nomi-agents/nomi-characters?label=catalog&style=flat)](https://github.com/nomi-agents/nomi-characters/releases/tag/catalog)
+[![License: MIT](https://img.shields.io/github/license/nomi-agents/nomi-characters?style=flat)](LICENSE)
+[![Website](https://img.shields.io/badge/website-withnomi.app-FB9466?style=flat)](https://withnomi.app)
 
-## Zero-Conflict PR Layout
+Official standalone marketplace for **[Nomi · 诺米](https://withnomi.app)** desktop character plugins (`.nomiplugin`), Rive rig sources, and starter templates.  
+Nomi 官方桌面角色插件市场（`.nomiplugin`）、Rive 源文件与三套创作者模板仓库。
 
-- `plugins/<id>/` — One directory per character plugin (no `dist/` committed in Git; CI builds & publishes automatically).
-- `templates/` — Three runnable starter templates (`static`, `sprite`, `rive`).
-- `sources/rive-nomi-complete/` — Rive source rig and artwork layers.
-- `scripts/` — Zero-dependency `init.mjs`, `validate.mjs`, `pack.mjs`, `build-catalog.mjs`, and `gen-voice.py`.
+> Default federated catalog URL: `https://github.com/nomi-agents/nomi-characters/releases/download/catalog/catalog.json`
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) to submit your own character via PR!
+## Included Characters & Templates · 收录内容
+
+| ID | Type | Description |
+| --- | --- | --- |
+| `com.nomi.character.nomi` | Official Character | Nomi·诺米 self-contained desktop character (Static SVG, Rive animation, zh voice clips, preset background) |
+| `template.character.static` | Starter Template | Minimal single-image / SVG static character pack |
+| `template.character.sprite` | Starter Template | Frame-by-frame sprite sheet character pack |
+| `template.character.rive` | Starter Template | Interactive Rive state-machine character pack |
+
+## Zero-Conflict PR Quickstart · 零冲突贡献流程
+
+No `dist/` archives or generated `catalog.json` are committed to Git; GitHub Actions validates every PR and automatically publishes the `catalog` Release after merge.
+
+```bash
+# 1. Scaffold a new character plugin (Node >= 22, zero dependencies)
+npm run init -- my-character
+
+# 2. Validate manifest, assets, and license
+npm run validate
+
+# 3. Open a pull request — see CONTRIBUTING.md for details
+```
+
+Test locally in **Nomi Desktop → Settings → Plugins → Import local `.nomiplugin`** (after running `npm run pack`).  
+在 Nomi 客户端中进入 **设置 → 插件市场 → 导入本地 `.nomiplugin`** 即可预览（先运行 `npm run pack`）。
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for full specs and guidelines.
+
+## Nomi Ecosystem · 生态仓库
+
+| Repository | Description |
+| --- | --- |
+| [`nomi-agents/nomi`](https://github.com/nomi-agents/nomi) | Main desktop & mobile app, unified local gateway, Agent Board & Swarm |
+| [`nomi-agents/nomi-characters`](https://github.com/nomi-agents/nomi-characters) | Desktop character plugins & templates (this repo) |
+| [`nomi-agents/nomi-themes`](https://github.com/nomi-agents/nomi-themes) | Workbench themes, visual suites & starter templates |
+| [`nomi-agents/nomi-plugins`](https://github.com/nomi-agents/nomi-plugins) | Declarative model-provider plugins & starter template |
