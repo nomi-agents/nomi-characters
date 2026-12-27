@@ -1,4 +1,4 @@
-# Cookieboty/nomi-characters
+# nomi-agents/nomi-characters
 
 Official standalone repository for Nomi desktop character plugins and starter templates.
 
