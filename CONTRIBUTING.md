@@ -14,7 +14,7 @@ Welcome! Adding a desktop character takes **one directory and zero dependencies*
    ```bash
    npm run validate
    ```
-4. Pack and test directly in Nomi (**Settings → Studio → Plugins → Import local plugin**):
+4. Pack and test directly in Nomi (**Settings → Plugin Marketplace → Import local plugin**, or in **Settings → General** under the desktop character section):
    ```bash
    npm run pack plugins/com.yourname.character.pip
    ```

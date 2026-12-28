@@ -33,8 +33,8 @@ npm run validate
 # 3. Open a pull request — see CONTRIBUTING.md for details
 ```
 
-Test locally in **Nomi Desktop → Settings → Plugins → Import local `.nomiplugin`** (after running `npm run pack`).  
-在 Nomi 客户端中进入 **设置 → 插件市场 → 导入本地 `.nomiplugin`** 即可预览（先运行 `npm run pack`）。
+Test locally in **Nomi Desktop → Settings → Plugin Marketplace → Import local plugin** (or **Settings → General**, after running `npm run pack`).  
+在 Nomi 客户端中进入 **设置 → 插件市场 → 导入本地插件**（或在 **设置 → 通用** 桌面角色区导入，先运行 `npm run pack`）。
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for full specs and guidelines.
 
